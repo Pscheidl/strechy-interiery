@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="307" height="293" viewBox="0 0 307 293">
+  <g fill="none" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- Roof outline, valleys, hips and ridge -->
+    <path d="M32.3 41h182.5v71H302v168.2H32.3Z M32.3 41l133 122.6L214.8 41 M32.3 280.2l133-116.6h65.3l71.4-51.6 M230.6 163.6l71.4 116.6" stroke="#938e86" stroke-width="1.4"/>
+    <!-- Standing seams, oriented by pitch -->
+    <path d="M48.5 41V280.2M64.4 41V280.2M79.7 41V280.2M95.3 41V280.2M110.7 41V280.2M126.4 41V280.2M141.8 41V280.2M157.2 41V280.2M172.5 41V280.2M188.2 41V280.2M203.5 41V280.2M214.8 135.5H302M214.8 158.7H302M214.8 182.3H302M214.8 206.5H302M214.8 230.5H302M214.8 253.8H302" stroke="#aba69d" stroke-width=".66"/>
+    <path d="M32.3 12.5H302M32.3 7.4v11.2M165.4 7.4v11.2M214.8 7.4v11.2M302 7.4v11.2M12.4 41v239.2M7.4 41h11.3M7.4 280.2h11.3" stroke="#a29c93" stroke-width=".72"/>
+  </g>
+  <path d="m165.4 22.8 5.9 10.9h-11.8Z" fill="#938e86"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="600" fill="#615b54" text-anchor="middle">
+    <text x="99" y="8.1">7 200</text><text x="258.4" y="8.1">4 000</text>
+    <text x="16.5" y="163.3" stroke="#f7f6f3" stroke-width="2.4" paint-order="stroke">5 600</text>
+    <text x="157" y="28">A</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="425" height="242" viewBox="0 0 425 242">
+  <g transform="rotate(-.9 184 155)" fill="none" stroke="#79756e" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Rafters, tie beam and wall plates -->
+    <path d="m12 169 172-109 177 107-3.4 4.7L184 66 15.1 174Z M33 156.3h303.5l8.4 5.1H24.8Z" stroke-width="1.8"/>
+    <path d="m14.1 171.2 170-108.3 175.5 106.3" stroke-width=".76"/>
+    <path d="M37 161.5v24h7.8v-24m284.2 0v24h8v-24m-157.1 0v23h8.2v-23" stroke-width="1.65"/>
+    <path d="M37 168.2h7.8m284.2 0h8M179.9 167h8.2" stroke-width="1"/>
+    <!-- Double-line struts, king post and raised collar -->
+    <g stroke-width="1.45">
+      <path d="M180.6 68v88.3h7V68.2m-7 32.5-54.9.4-5.8 3.8h60.7m7 0H245l-6.7-4.1-50.7-.1"/>
+      <path d="M120 111v45.3h5.3v-48.6m119.8 0v48.6h5.3v-45.5"/>
+      <path d="m126 104.9 54.6 51.4h-5.8l-50.1-47.6m63 47.6 56.4-51.2m-51.1 51.2 52.1-47.8"/>
+    </g>
+    <g stroke-width=".8">
+      <path d="M179.2 65.8h9.6v7.9h-9.6Zm-.4 88.9h10.3v10.5h-10.3Zm-60.4-1.6h7.9v7.5h-7.9Zm125.8 0h7.4v7.5h-7.4Z"/>
+      <path d="M180.8 68h6m-5.6 89.2h5.1m-4.9 5.2h5.3"/>
+    </g>
+    <!-- Extension lines, elevation marks and diagonal dimension -->
+    <g stroke="#aaa59c" stroke-width=".65">
+      <path d="m29 135.6 155-98.8 72.2 44.1m-70.6-43.2H365m-114.2 40-12.6 14.2M184 55.8V31m-2.6 8.3 5.3-3.4m-158 97.7 2.8 4.4m220-60.5 4 3.2"/>
+      <path d="M296 128.9h66.5m-6.4 37.5h24M40.8 187.8v44m143.3-43.8v21.8m148.8-22.1V232M31.8 204h306.6M31.8 225.2h306.6"/>
+      <path d="M184 72v86" stroke-dasharray="4.3 2.8"/>
+    </g>
+    <g stroke="#878279" stroke-width="1.35">
+      <path d="m37.6 206.8 6.4-5.7m137 5.7 6.3-5.7m142.2 5.7 6.6-5.7m-298.5 27 6.4-5.7m285.5 5.7 6.6-5.7m-154.8-182 5.4-4.5"/>
+      <path d="m317 37.7-5.7-7.1h11.4Zm0-7.1v-5.5h48.4m-18.2 103.8-5.7-7h11.4Zm0-7v-5.3h48.5"/>
+    </g>
+    <g fill="#726d65" stroke="none" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="12">
+      <text x="66" y="101" transform="rotate(-32.5 66 101)">4 285</text>
+      <text x="229" y="64" transform="rotate(32 229 64)">35°</text>
+      <text x="322" y="22.5">+5,320</text><text x="350.5" y="114">+2,650</text>
+      <g text-anchor="middle" font-size="11.5">
+        <text x="112" y="201">4 200</text><text x="258" y="201">4 200</text><text x="185" y="222">8 400</text>
+      </g>
+      <text x="3" y="141" font-size="15">E</text>
+    </g>
+  </g>
+</svg>
